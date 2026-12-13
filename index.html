@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reality to inherited world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&display=swap">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div id="vignette"></div>
+  <div id="loading">Loading the 3D engine…</div>
+  <div id="crosshair"></div>
+  <div id="joystick"><i></i></div>
+
+  <header id="caption">
+    <p class="kicker">Stage <span id="stage-num">1</span> of <span id="stage-total">1</span></p>
+    <h1 id="stage-name"></h1>
+    <p id="stage-desc"></p>
+  </header>
+
+  <nav id="tools" aria-label="View controls">
+    <button id="btn-walk">Walk in first person</button>
+    <button id="btn-tour" aria-pressed="false">Play tour</button>
+    <button id="btn-lines" aria-pressed="true">Sketch lines</button>
+    <button id="btn-quality">Quality: high</button>
+  </nav>
+
+  <div id="stage-bar"><ol id="stages" aria-label="Stages"></ol></div>
+  <p id="hint"></p>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
